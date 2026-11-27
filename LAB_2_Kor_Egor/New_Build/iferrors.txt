@@ -1,0 +1,3 @@
+where g++
+cmake -S MotionGL -B MotionGL\build -G "MinGW Makefiles" -DCMAKE_MAKE_PROGRAM="*****/gcc/bin/make.exe" -DMOTIONGL_FORCE_FETCH_GLFW=ON
+cmake --build MotionGL\build --parallel
